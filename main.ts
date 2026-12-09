@@ -8,12 +8,15 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 // The line: the cat reviews its human like a landlord reviews a tenant
-// who is behind on everything that matters. Sixty-hour weeks and rent
+// who is behind on everything that matters. It opens mid-verdict —
+// "Sixty hours a week" — no throat-clearing, the way a cat skips
+// pleasantries and goes straight to the bill. Sixty-hour weeks and rent
 // cover the career and the money; "a flat I already own" is pure cat —
-// the human pays for a home the cat has already claimed. The turn lands
-// at the end: the human who chases performance bonuses now begs for the
-// cat's affection as if it were one, and the sentence stops there.
-const ENTRY = "He works sixty hours a week to afford a flat I already own, then begs for my affection like it's a performance bonus.";
+// the human pays for a home the cat has already claimed. "And he still
+// begs" is the disdain: even after all that labour, the human is no
+// closer to the affection, which he chases as if it were a performance
+// bonus he could earn — and the sentence stops there.
+const ENTRY = "Sixty hours a week to afford a flat I already own, and he still begs for my affection like it's a performance bonus.";
 
 // Guard the gate before writing: the entry must be 1-199 characters and
 // not only whitespace, so a bad edit fails loudly instead of shipping.
